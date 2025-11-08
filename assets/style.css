@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* 🎨 Warna utama */
+:root {
+  --pink: #ff4ca3;
+  --pink-soft: #f8bbd0;
+  --pink-strong: #f48fb1;
+  --blue: #90caf9;
+  --blue-strong: #64b5f6;
+  --accent: #ea87c2;
+  --muted: #f3f4f8;
+  --white: #ffffff;
+  --text-dark: #2d2d2d;
+}
+
+/* ======== BASE ======== */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #f7f7fb 0%, #fafafe 100%);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* ======== HEADER ======== */
+.site-header {
+  background: linear-gradient(90deg, var(--pink), var(--blue-strong));
+  color: #fff;
+  padding: 18px 0;
+  box-shadow: 0 6px 20px rgba(109, 76, 255, 0.12);
+}
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.site-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+.nav-right a {
+  color: rgba(255, 255, 255, 0.95);
+  text-decoration: none;
+  margin-left: 12px;
+  font-weight: 500;
+  transition: opacity .2s;
+}
+.nav-right a:hover { opacity: .8; }
+
+/* ======== CARD ======== */
+.main-card {
+  margin-top: 18px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+/* ======== BUTTON ======== */
+.btn,
+.submit,
+button {
+  background: linear-gradient(90deg, var(--pink), var(--blue-strong));
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform .2s, opacity .2s;
+}
+.btn:hover,
+.submit:hover,
+button:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* ======== SEARCH BAR ======== */
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 14px;
+}
+.search-box {
+  flex: 1;
+  display: flex;
+  gap: 8px;
+}
+.search-box input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #e6e7ee;
+}
+.search-box button {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: var(--pink);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ======== TABLE (simpler, cleaner) ======== */
+.table-wrap {
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #f9f9fb;
+  color: var(--pink);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+tr:nth-child(even) {
+  background: #fcfcfd;
+}
+
+tr:hover td {
+  background: #fff5f9;
+}
+
+/* ======== BADGE ======== */
+.badge {
+  display: inline-block;
+  padding: 6px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #fff;
+  font-weight: 500;
+}
+.badge-green { background: #168ea3; }
+.badge-purple { background: var(--pink); }
+
+/* ======== FORM ======== */
+.form-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.form-row .col {
+  flex: 1;
+  min-width: 200px;
+}
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e6e7ee;
+  width: 100%;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--blue-strong);
+  box-shadow: 0 0 0 3px rgba(144, 202, 249, 0.25);
+}
+
+/* ======== PAGINATION ======== */
+.pagination a {
+  text-decoration: none;
+  padding: 6px 10px;
+  margin-right: 6px;
+  border-radius: 6px;
+  color: var(--blue-strong);
+  font-weight: 500;
+  transition: background .2s;
+}
+.pagination a:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* ======== FOOTER ======== */
+.site-footer {
+  text-align: center;
+  color: #777;
+  padding: 18px;
+  font-size: 14px;
+}
+
+/* ======== LOGIN PAGE ======== */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(120deg, var(--pink), var(--blue));
+}
+.login-box {
+  background: #fff;
+  padding: 32px 40px;
+  border-radius: 14px;
+  width: 360px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+.login-box h2 {
+  text-align: center;
+  color: var(--pink);
+  margin-bottom: 20px;
+}
+.input-group {
+  margin-bottom: 14px;
+}
+.input-group label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+.alert {
+  background: #ffe3ec;
+  color: #b91c1c;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
